@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Χρόνια πολλά, μπαμπά!</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <main>
+
+        <p class="subtitle">✦ HAPPY BIRTHDAY ✦</p>
+
+        <h1>Χρόνια πολλά, μπαμπά!</h1>
+
+        <p id="instructions">
+            Κάνε μια ευχή και σβήσε τα κεράκια!
+        </p>
+
+        <!-- Τούρτα -->
+
+        <div class="cake">
+
+            <div class="candles">
+
+                <button class="candle" onclick="blow(this)">
+                    <span class="flame"></span>
+                </button>
+
+                <button class="candle" onclick="blow(this)">
+                    <span class="flame"></span>
+                </button>
+
+                <button class="candle" onclick="blow(this)">
+                    <span class="flame"></span>
+                </button>
+
+                <button class="candle" onclick="blow(this)">
+                    <span class="flame"></span>
+                </button>
+
+                <button class="candle" onclick="blow(this)">
+                    <span class="flame"></span>
+                </button>
+
+            </div>
+
+            <div class="icing"></div>
+
+            <div class="cake-body">
+                <div class="cream"></div>
+                <div class="decoration">♥ ♥ ♥ ♥ ♥</div>
+            </div>
+
+            <div class="plate"></div>
+
+        </div>
+
+        <p id="counter">Απομένουν 5 κεράκια</p>
+
+        <!-- Κουμπιά -->
+
+        <button class="control" id="micButton"
+                onclick="startMicrophone()">
+            🎤 Φύσηξε τα κεράκια
+        </button>
+
+        <button class="control" onclick="resetCake()">
+            ↻ Ξανά
+        </button>
+
+        <!-- Μήνυμα έκπληξης -->
+
+        <div id="surprise" hidden>
+
+            <h2>Χρόνια πολλά στον καλύτερο μπαμπά!</h2>
+
+            <p>
+                Να είσαι πάντα υγιής, χαρούμενος
+                και γεμάτος χαμόγελα!
+            </p>
+
+            <h2>Σε αγαπάμε πολύ! ❤️</h2>
+
+        </div>
+
+        
+
+    </main>
+
+    <div id="effects"></div>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
